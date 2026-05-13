@@ -1,0 +1,52 @@
+{
+  "inventory": [
+    {
+      "id": "1",
+      "inventory_name": "Ноутбук Lenovo",
+      "description": "Робочий ноутбук для офісу та навчання",
+      "photo": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+    },
+    {
+      "id": "2",
+      "inventory_name": "Офісний стілець",
+      "description": "Зручний стілець для робочого місця",
+      "photo": "https://images.unsplash.com/photo-1503602642458-232111445657"
+    },
+    {
+      "id": "3",
+      "inventory_name": "Принтер Canon",
+      "description": "Принтер для друку документів на складі",
+      "photo": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6"
+    },
+    {
+    "id": "4",
+    "inventory_name": "Монітор Samsung",
+    "description": "24-дюймовий монітор для роботи та мультимедіа",
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf"
+    },
+    {
+      "id": "5",
+      "inventory_name": "Механічна клавіатура",
+      "description": "Клавіатура з підсвіткою для комфортної роботи",
+      "photo": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae"
+    },
+    {
+      "id": "6",
+      "inventory_name": "Комп’ютерна миша Logitech",
+      "description": "Бездротова миша для офісної роботи",
+      "photo": "https://images.unsplash.com/photo-1527814050087-3793815479db"
+    },
+    {
+      "id": "7",
+      "inventory_name": "Навушники Sony",
+      "description": "Накладні навушники з шумозаглушенням",
+      "photo": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    },
+    {
+      "id": "8",
+      "inventory_name": "Графічний планшет",
+      "description": "Планшет для цифрового малювання та дизайну",
+      "photo": "https://images.unsplash.com/photo-1587614382346-4ec70e388b28"
+    }
+  ]
+}
